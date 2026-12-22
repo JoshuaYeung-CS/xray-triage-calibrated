@@ -10,7 +10,7 @@ is unsure about to a radiologist, instead of guessing.
 > children were flagged "likely pneumonia", and 52 unclear films (8%) were sent to a radiologist.
 > Ranking quality: test AUROC **0.991** (95% CI 0.984–0.996).
 
-**Live demo:** LIVE_LINK_TODO (no login needed) · **Model:** ResNet-18 fine-tuned, served with onnxruntime on CPU, 23 ms per image
+**Try it:** `streamlit run streamlit_app.py` after the [local setup](#setup-and-run-locally); there is no hosted demo · **Model:** ResNet-18 fine-tuned, served with onnxruntime on CPU, 23 ms per image
 
 > ⚠️ Research demo, **not a medical device**. Trained on one public pediatric dataset; never use it to diagnose or rule out pneumonia.
 
@@ -146,9 +146,7 @@ while the seed-to-seed spread in specificity (68.8–88.9%) is far larger than v
 
 ## Screenshots
 
-The figures above are rendered from the model's saved outputs. A screenshot of the live app goes here once it is deployed:
-
-<!-- ![App screenshot](docs/app.png) -->
+The figures above are rendered from the model's saved outputs. To see the app itself, [run it locally](#setup-and-run-locally).
 
 ## Limits
 
@@ -233,7 +231,7 @@ python scripts/make_figures.py data/pneumoniamnist_128.npz
 | Model accuracy or performance metrics | [Model performance](#model-performance-held-out-test-set-624-images) |
 | Disclosure of AI development tools used | [AI development tools used](#ai-development-tools-used) |
 | Python for the AI/ML components | All training, calibration and inference code is Python |
-| Live deployment link | LIVE_LINK_TODO |
+| Live deployment link | None: the app is not hosted. It [runs locally](#setup-and-run-locally) from the model in the repo |
 | Responsible AI: safety, explainability, privacy, limits | Triage band, heatmaps, [Limits](#limits) |
 
 ## AI development tools used
