@@ -1,4 +1,4 @@
-# What the deployed app needs (Streamlit Community Cloud). No PyTorch: the model runs on onnxruntime.
+# What the app needs. No PyTorch: the model runs on onnxruntime.
 streamlit==1.66.1
 onnxruntime==1.31.1
 numpy>=1.26,<3

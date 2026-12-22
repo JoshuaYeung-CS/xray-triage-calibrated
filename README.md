@@ -67,7 +67,7 @@ test set scored once (protocol committed before any test number existed: scripts
 ONNX export (44.7 MB) ── checked against PyTorch on all 624 test images (max logit gap 6.5e-5)
         │
         ▼
-Streamlit app: onnxruntime on CPU, no PyTorch in the deployed app
+Streamlit app: onnxruntime on CPU, no PyTorch needed to run it
 ```
 
 **Heatmaps without autograd.** The network ends in global average pooling and one linear unit, so
